@@ -2,18 +2,15 @@
 
 > **Continuity role:** operational checkpoint
 > **Status:** current
-> **Last verified:** 2026-11-06
+> **Last verified:** 2026-12-01
 > **Owns:** verified current state, active work, known gaps, and next useful action
 > **Update when:** a meaningful stopping point changes any of those facts
 
 ## Verified checkpoint
 
-the static change atlas remains implemented under retired spec 004. the codex
-Plan router now automatically loads an available `attention-aperture` skill
-for an authorized saved material spec. the companion pass checks instrument
-fit, binds its authored model to source fingerprints, and preserves atlas and
-Markdown authority. text-only, unavailable-tool, and unsupported-format paths
-remain explicit. no renderer or checker code changed.
+Plan illustrates a transition by following a withdrawn draft into its next
+revision. Close uses the same example to show how to report what a store check
+actually observed. Both examples live in the shared workflow references.
 
 Verification performed:
 
@@ -21,13 +18,12 @@ Verification performed:
 python3 -m unittest discover -s tests -v
 python3 skills/manage-project-docs/scripts/check_docset.py .
 python3 ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py skills/manage-project-docs
-python3 skills/manage-project-docs/scripts/render_change_atlas.py specs/004-change-atlas.md --output build/change-atlas/004-change-atlas.html --check
 ```
 
 Evidence of success:
 
 ```text
-17 tests OK; check_docset 0 errors and 0 warnings; skill valid; atlas current; installed routing resolves
+17 tests passed. The document checker reported zero errors and warnings. The skill package passed validation.
 ```
 
 ## Working now

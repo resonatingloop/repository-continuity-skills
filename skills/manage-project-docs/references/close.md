@@ -56,7 +56,9 @@ Bulky proof (browser profiles, published runtimes, driver binaries): keep the re
 
 ## 5. Report honestly, in the conversation
 
-The close report is the message to the owner, not a repository file. List
-validation results, documents changed, unproven items, and the next
-transition. Suite transcripts belong here if they belong anywhere. Do not
-describe normalized or reconstructed facts as exact.
+Report to the owner in the conversation. Say what the check exercised and what
+you observed. For example, “the store accepted a new revision after withdrawal
+and retained the withdrawn draft in history” is enough for a claim about the
+store. Include documents changed, unproven items, and the next transition.
+Suite transcripts belong here if needed. Identify normalized or reconstructed
+facts as such.

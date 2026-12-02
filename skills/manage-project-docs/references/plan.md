@@ -11,8 +11,10 @@ authorize them.
 Read durable intent, current status, relevant contracts, the implemented seams
 likely to change, and existing tests. Do not re-derive the entire project.
 
-Name the current state and the proposed new state. Identify any conflict that
-requires a contract decision before the spec can be accepted.
+Describe the transition. When its meaning depends on what happens next, follow
+one ordinary action further. For example, after an author withdraws a draft,
+can they start another revision, and what happens to the withdrawn draft in the
+history? Identify any conflict that needs a contract decision before acceptance.
 
 ## 2. Declare the change shape
 
