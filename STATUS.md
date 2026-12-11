@@ -2,7 +2,7 @@
 
 > **Continuity role:** operational checkpoint
 > **Status:** current
-> **Last verified:** 2026-12-01
+> **Last verified:** 2026-12-07
 > **Owns:** verified current state, active work, known gaps, and next useful action
 > **Update when:** a meaningful stopping point changes any of those facts
 
@@ -10,7 +10,8 @@
 
 Plan illustrates a transition by following a withdrawn draft into its next
 revision. Close uses the same example to show how to report what a store check
-actually observed. Both examples live in the shared workflow references.
+actually observed. The saved-spec companion handoff now brings the practical
+finding back to the owner and identifies which items any review marks cover.
 
 Verification performed:
 

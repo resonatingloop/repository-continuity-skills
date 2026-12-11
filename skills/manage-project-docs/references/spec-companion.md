@@ -43,7 +43,10 @@ current while accepting a newer spec revision.
 ## present and preserve authority
 
 link the companion, atlas, and canonical spec together in the handoff, with
-one short sentence naming the companion's question and scope. keep source
+a sentence giving the finding the owner needs for the decision. for example,
+if public use comes after a private trial, say who can use the result at each
+point and what still needs approval. identify what any returned marks covered.
+keep source
 fidelity, interaction checks, rendered inspection, and owner understanding
 distinct. selection, traversal, and review marks accept nothing and edit no
 source. owner acceptance applies only to the exact canonical spec revision.
